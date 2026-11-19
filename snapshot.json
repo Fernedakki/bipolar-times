@@ -2,64 +2,64 @@
   "publication": "The BiPolar Times",
   "slogan": "The Newspaper That Connects The Markets Of Both Worlds",
   "timezone": "Asia/Bangkok",
-  "exportedAt": "2026-11-13T03:55:44.935Z",
+  "exportedAt": "2026-11-19T08:26:34.138Z",
   "generatedFrom": "private-dashboard",
   "sections": {
     "us": {
       "id": "us",
       "label": "US",
       "ticker": "NYSE · NASDAQ · S&P 500",
-      "lastUpdated": "2026-11-13T03:33:58.133Z",
+      "lastUpdated": "2026-11-19T08:13:41.453Z",
       "news": [
         {
-          "headline": "October U.S. PPI Due Friday; Consensus at 6.6% YoY as Fed Hike Odds Rise",
-          "body": "October PPI data is set for release at 8:30 a.m. ET on Friday, Nov. 13, with consensus forecasting a 6.6% year-over-year print — up from 6.3% in September — and a cooling 0.4% month-over-month headline versus the prior 1.3% spike. The report follows a hotter-than-expected October CPI print of 0.4% MoM released Nov. 10, which lifted Fed rate-hike odds for December. The 10-year Treasury yield stands near 5.04% and markets are pricing significant probability of a 25–50 bps December hike; a further PPI surprise would add additional pressure on rate-sensitive equities and growth stocks.",
-          "sector": "Other",
-          "sentiment": "negative",
-          "magnitude": "high",
-          "source": "TokenPost / TradingKey / Trading Economics",
-          "publishedAtISO": "2026-11-12T22:17:00Z",
-          "publishedAt": "Nov 13, 2026, 05:17 Bangkok"
-        },
-        {
-          "headline": "Cisco Q1 FY2027 Revenue Hits Record $18.52B, Up 24%; Raises Full-Year Outlook",
-          "body": "Cisco reported fiscal Q1 2027 revenue of $18.52 billion, surpassing the $18.12 billion consensus by ~2.2%, with non-GAAP EPS of $1.40 beating the $1.29 estimate by 8.5% and rising 40% year-over-year. Product revenue surged 32% to $14.67 billion, driven by AI infrastructure networking demand, and the company raised its fiscal 2027 guidance. Shares edged higher after hours, reinforcing the AI capex cycle thesis that extends well beyond chip makers into networking infrastructure. The beat comes alongside $9.3 billion in AI infrastructure orders received during all of fiscal 2026.",
+          "headline": "Anthropic Prices Record $81.3B IPO at $83/Share, Debuts on Nasdaq as ANT",
+          "body": "Anthropic priced its IPO at $83 per share on Nov. 18, above its $70–$78 range, raising $81.3 billion and surpassing SpaceX as the largest IPO on record. The offering was upsized to ~980 million shares, implying a fully diluted market cap of approximately $1.5 trillion. Nasdaq 100 futures climbed 2% and S&P 500 futures gained 1.1% ahead of the Thursday debut. Shares are set to open on Nasdaq under ticker ANT, with early analyst targets ranging from $92 (Morningstar) to $105 (KGI Securities).",
           "sector": "Technology",
           "sentiment": "positive",
           "magnitude": "high",
-          "source": "CNBC / Substack (Analysis Official)",
-          "publishedAtISO": "2026-11-12T21:30:00Z",
-          "publishedAt": "Nov 13, 2026, 04:30 Bangkok"
+          "source": "CNBC / Bloomberg",
+          "publishedAtISO": "2026-11-19T08:00:00Z",
+          "publishedAt": "Nov 19, 2026, 15:00 Bangkok"
         },
         {
-          "headline": "Cerebras Systems Surges ~15% After-Hours on Revenue Beat and Microsoft Deal",
-          "body": "Cerebras (CBRS) reported Q3 core revenue of $230.9 million, an 8% beat versus the $214.7 million consensus and +70% year-over-year growth, while issuing Q4 guidance of $310–$330 million that topped expectations. The company also announced a new hyperscaler deal with Microsoft, adding a major enterprise anchor. Shares jumped ~15% in extended trading after losing nearly half their value since the company's May 2026 IPO at $185; management guided for revenue to triple in 2027. The result adds further momentum to the AI inference chip theme alongside CoreWeave's blowout earlier in the week.",
+          "headline": "Nvidia Posts 103% Revenue Beat, Board Permanently Bars Jensen Huang Return",
+          "body": "Nvidia reported Q3 FY2027 revenue of $115.8B (+103% YoY), beating estimates, with diluted EPS of $2.68 vs. the $2.48 consensus, and issued Q4 guidance of ~$130B in revenue vs. the $125.1B Street estimate. Despite the strong print, shares fell 2.9% on Wednesday as board chair Harvey Jones definitively ruled out reinstating Jensen Huang as CEO following his resignation over conduct violations. Moody's also cut its outlook following the leadership change. Concerns persist around supplier negotiations, roadmap continuity, and China-related export risk under new leadership.",
           "sector": "Technology",
-          "sentiment": "positive",
+          "sentiment": "neutral",
           "magnitude": "high",
           "source": "CNBC / Yahoo Finance",
-          "publishedAtISO": "2026-11-12T21:07:00Z",
-          "publishedAt": "Nov 13, 2026, 04:07 Bangkok"
+          "publishedAtISO": "2026-11-18T22:30:00Z",
+          "publishedAt": "Nov 19, 2026, 05:30 Bangkok"
         },
         {
-          "headline": "Kraft Heinz Holds Investor Day on NYSE Debut; Projects Return to Growth in 2027",
-          "body": "Kraft Heinz (KHC) hosted its 2026 Investor Day on Nov. 12, coinciding with its newly completed transfer from Nasdaq to the NYSE, where CEO Steve Cahillane outlined a strategy for volume-led profitable growth in developing and emerging markets. The company guided for relatively flat full-year organic net sales and a low-single-digit decline in adjusted operating income in 2026, with a return to growth projected for 2027. Shares rose ~2% on the day as investors welcomed the clearer strategic roadmap, though the stock remains loss-making with a negative TTM EPS, keeping valuation multiples unapplicable on an earnings basis.",
-          "sector": "Other",
-          "sentiment": "neutral",
-          "magnitude": "medium",
-          "source": "Yahoo Finance / GuruFocus",
-          "publishedAtISO": "2026-11-12T19:57:00Z",
-          "publishedAt": "Nov 13, 2026, 02:57 Bangkok"
-        },
-        {
-          "headline": "Nvidia CEO Jensen Huang Resigns Immediately Amid Spy Scandal, Stock Off 20% in Nov.",
-          "body": "Nvidia's board announced the immediate resignation of co-founder and CEO Jensen Huang on Nov. 12, citing affairs including one with a Chinese national suspected by U.S. intelligence of being a state asset. CFO Colette Kress was named interim CEO, with Harvey C. Jones appointed board chairman. NVDA closed down 4.34% on the day and is off roughly 20% in November alone, dragging the Nasdaq and S&P 500 lower; Congress opened a probe and the FBI is separately investigating. Markets face continued uncertainty around Nvidia's AI chip strategy and pending Hugging Face acquisition following the leadership void.",
-          "sector": "Technology",
+          "headline": "CMS 'CRUSH' Anti-Fraud Rule Sends UnitedHealth -12%, Humana -13%",
+          "body": "The Centers for Medicare & Medicaid Services proposed the CRUSH rule on Nov. 16, which expands Medicare Advantage audits and would allow CMS to retroactively recover improper payments, projecting $90B in taxpayer savings over a decade. UnitedHealth (UNH), a 4.32% Dow component, fell as much as 12% over two sessions; Humana dropped 13%, CVS fell ~3%, and Cigna declined ~2%, dragging the Dow to session lows. Morgan Stanley estimated potential repayments could equal 11%–51% of its 2028 EPS estimates for the major managed-care names. The rule remains a proposal open for comment until Jan. 19, 2027, and analysts expect significant legal challenges similar to those that struck down a prior CMS framework in 2025.",
+          "sector": "Healthcare",
           "sentiment": "negative",
           "magnitude": "high",
-          "source": "CBS News / Forbes / CNN",
-          "publishedAtISO": "2026-11-12T13:57:00Z",
-          "publishedAt": "Nov 12, 2026, 20:57 Bangkok"
+          "source": "Yahoo Finance / Healthcare Dive",
+          "publishedAtISO": "2026-11-18T21:42:00Z",
+          "publishedAt": "Nov 19, 2026, 04:42 Bangkok"
+        },
+        {
+          "headline": "Hawkish FOMC Minutes Cement Dec. Hike; Waller Floats 50bp Move",
+          "body": "Minutes from the Oct. 27–28 FOMC meeting, released Nov. 18, showed nearly all officials view further rate increases as likely appropriate in coming months, with a few explicitly open to a hike exceeding 25bp in December if inflation data disappoint. Fed Governor Waller separately argued the Fed should raise 50bp in December absent a clear signal of a January hike. Markets received the minutes calmly as the message was largely pre-priced, with CME FedWatch showing ~92–95% odds of a 25bp hike on Dec. 9. The 10-year Treasury yield held above 5.08% and the dollar extended to a 19-month high, pressuring rate-sensitive equities including semis.",
+          "sector": "Finance",
+          "sentiment": "negative",
+          "magnitude": "high",
+          "source": "FX Street / XTB / Bloomberg",
+          "publishedAtISO": "2026-11-18T19:06:00Z",
+          "publishedAt": "Nov 19, 2026, 02:06 Bangkok"
+        },
+        {
+          "headline": "PanW, Target, Lowe's Earnings Due; Walmart Reports Q3 FY27 Before Open",
+          "body": "Walmart (WMT) reports fiscal Q3 2027 results before the market open on Nov. 19, with consensus calling for $0.64 EPS on $187.3B in revenue; last quarter the retailer beat by $0.07 on $187.9B in actual revenue. Focus will be on U.S. comparable sales trends and the holiday outlook after Q2 e-commerce growth of 23% and advertising revenue growth of 38%. PANW reported after the close on Nov. 18 and results will also factor into Thursday's tech tape alongside the Anthropic debut. S&P 500 eligibility rules are expected to prevent Anthropic from joining the index before late 2027, limiting passive inflow pressure near-term.",
+          "sector": "Consumer Discretionary",
+          "sentiment": "neutral",
+          "magnitude": "medium",
+          "source": "Motley Fool / TipRanks / Edward Jones",
+          "publishedAtISO": "2026-11-18T13:00:00Z",
+          "publishedAt": "Nov 18, 2026, 20:00 Bangkok"
         }
       ]
     },
@@ -67,57 +67,57 @@
       "id": "asia",
       "label": "East + SE Asia",
       "ticker": "Nikkei · HSI · SSE · KOSPI · TWSE · SET · SGX · IDX · KLSE · PSEi · VN-Index",
-      "lastUpdated": "2026-11-13T03:35:45.372Z",
+      "lastUpdated": "2026-11-19T08:14:44.526Z",
       "news": [
         {
-          "headline": "Japan Megabanks MUFG, SMFG & Mizuho Report H1 Earnings on BOJ-Rate Tailwind",
-          "body": "All three of Japan's megabanks — MUFG, Sumitomo Mitsui Financial Group and Mizuho — held their Q2 FY2027 earnings calls on November 13, with Q1 net income of ¥809.4 billion, ¥501.3 billion and ¥422.9 billion respectively, putting Mizuho at 32.5% and SMFG at 29.5% of full-year targets ahead of a linear run rate. BOJ rate normalisation continues to widen net interest margins, while SMFG's first-half records across gross profit, net business profit and net income reinforce the case for further full-year upgrades. The results are a key catalyst for Japan bank stocks on a day the Nikkei gains 1.6%, sustaining investor expectations for a BOJ December rate hike now priced at ~82%.",
-          "sector": "Finance",
-          "sentiment": "positive",
-          "magnitude": "high",
-          "source": "Mizuho IR / Yahoo Finance / IR-Tracker",
-          "publishedAtISO": "2026-11-13T05:30:00Z",
-          "publishedAt": "Nov 13, 2026, 12:30 Bangkok"
-        },
-        {
-          "headline": "Singtel H1 Underlying Profit Rises 10% to S$1.49B; Dividend Up 10%",
-          "body": "Singapore Telecommunications reported first-half FY2027 underlying net profit of S$1.49 billion, up 10.4% year-on-year, driven by double-digit EBIT growth at Optus, NCS and Digital InfraCo, plus higher contributions from regional associates Bharti Airtel and AIS. The company raised its full-year EBIT guidance and declared an interim dividend of 9.0 Singapore cents per share — up 10% from 8.2 cents — totalling about S$1.47 billion payable in December. Singtel has now repurchased and cancelled ~S$1 billion of shares under its S$2 billion buyback, and capital recycling has unlocked S$6.8 billion toward a S$9 billion mid-term target, lifting STI sentiment for dividend-growth plays.",
-          "sector": "Technology",
+          "headline": "Korea-China FTA Services Deal Sends Korean Travel Stocks Surging Up to 19%",
+          "body": "South Korea and China concluded substantive follow-up negotiations on services and investment under their bilateral FTA at a Shenzhen summit on November 18, covering cultural content, tourism, and legal services alongside stronger investment protections. Korean travel stocks surged sharply on November 19, with Verygood Tour jumping 19%, Hana Tour gaining 16%, and Yellow Balloon Tour hitting its daily upper limit, as markets priced in the prospect of Korean travel agencies being allowed to recruit Chinese tourists directly — a signal of easing on the longstanding Hallyu ban. The broader KOSPI struggled to find direction despite the positive development, as AI-sector headwinds continued to weigh on the index. The deal was described by Seoul's presidential office as a qualitative advance in bilateral economic ties.",
+          "sector": "Other",
           "sentiment": "positive",
           "magnitude": "medium",
-          "source": "Singtel / Reuters",
-          "publishedAtISO": "2026-11-13T01:00:00Z",
-          "publishedAt": "Nov 13, 2026, 08:00 Bangkok"
+          "source": "Korea Times / Seoul Economic Daily / Yonhap",
+          "publishedAtISO": "2026-11-19T05:17:00Z",
+          "publishedAt": "Nov 19, 2026, 12:17 Bangkok"
         },
         {
-          "headline": "Alibaba Sinks 7% as U.S. Moves to Curb China Remote AI Chip Access",
-          "body": "U.S.-listed Chinese tech stocks fell sharply on November 12 after reports that Washington is finalizing restrictions on China's remote access to advanced AI chips via cloud platforms. Alibaba dropped ~7%, Baidu fell ~4%, and PDD slid ~3% on the Nasdaq Golden Dragon China Index, which declined over 3%. Hong Kong-listed Tencent and Alibaba H-shares also fell. The dual pressure from the AI chip access curbs and tepid Singles' Day sales data underscored investor concern over China's tech sector growth ceiling.",
+          "headline": "Tencent Q3 Miss Sends Shares to 2.5-Year Low as AI Capex Surges 225%",
+          "body": "Tencent reported Q3 2026 revenue of 207.3 billion yuan, below the 210.8 billion yuan analyst consensus, while non-IFRS operating profit fell 6% to 68.1 billion yuan and adjusted net profit declined 6% to 66.5 billion yuan. Capital expenditure surged to 81.4 billion yuan — up from 52.8 billion yuan the prior quarter — as payments for capex jumped 225% year-on-year to fund AI infrastructure. The Hong Kong-listed stock dropped over 6% to HK$350, its lowest since May 2024, dragging the Hang Seng lower as hyperscalers and platform peers were sold in sympathy. Markets are concerned that heavy AI spending is compressing near-term free cash flow with limited near-term visibility on returns.",
           "sector": "Technology",
           "sentiment": "negative",
           "magnitude": "high",
-          "source": "247 Wall St / Newsquawk",
-          "publishedAtISO": "2026-11-12T18:57:00Z",
-          "publishedAt": "Nov 13, 2026, 01:57 Bangkok"
+          "source": "Investing.com / Reuters",
+          "publishedAtISO": "2026-11-19T04:08:00Z",
+          "publishedAt": "Nov 19, 2026, 11:08 Bangkok"
         },
         {
-          "headline": "SMIC Q3 Profit More Than Doubles to $428M on Record $3.19B Revenue",
-          "body": "China's Semiconductor Manufacturing International Corp reported a 123.4% jump in third-quarter net profit to $428.4 million on November 12, beating the $418.4 million consensus, while revenue surged 33.9% to a record $3.19 billion, topping the $3.09 billion forecast. Gross margin hit 29.9%, up from 25.3% in Q2, and utilisation reached 97.3%; co-CEO Zhao Haijun guided Q4 sequential revenue growth of 4–6% and raised the full-year revenue outlook to above $12 billion, up nearly 30% year-on-year. The blowout result underscores China's domestic chip localisation drive and AI-linked demand, reinforcing the bull case for Hong Kong-listed semiconductor stocks despite ongoing U.S. export restrictions on advanced equipment.",
-          "sector": "Technology",
+          "headline": "BoJ's Ueda Reaffirms Rate-Hike Path, Flags Inflation Overshoot Risk from Weak Yen",
+          "body": "Bank of Japan Governor Kazuo Ueda told parliament on November 19 that the central bank will continue raising interest rates, citing still-accommodative financial conditions and warning that yen weakness poses an upside risk to inflation. A Reuters poll published the same day showed a majority of economists expect the BoJ to hike for a third time this year at the December meeting and again by end-March. Ueda's hawkish framing reinforced December hike expectations — priced at ~95% — while TOPIX Banks opened down 2.1% as MUFG fell 3.2% on concerns about credit demand and bond-market repricing. The Nikkei 225 swung between gains and losses before edging higher despite the hawkish tone.",
+          "sector": "Finance",
+          "sentiment": "negative",
+          "magnitude": "high",
+          "source": "Reuters / Jiji Press",
+          "publishedAtISO": "2026-11-19T01:16:00Z",
+          "publishedAt": "Nov 19, 2026, 08:16 Bangkok"
+        },
+        {
+          "headline": "Japan October Trade Deficit Narrows Sharply to ¥476.5bn, Beating Forecasts by Half",
+          "body": "Japan's Ministry of Finance reported a merchandise trade deficit of 476.5 billion yen ($3.1 billion) for October, its sixth consecutive monthly shortfall but far narrower than the 956 billion yen expected by analysts. Exports surged 20.5% year-on-year to a record 11.77 trillion yen — the highest since comparable records began in 1979 — driven by auto shipments to the US (+23.9%) and semiconductor exports to Asia. Imports rose 21.6%, lifted by soaring crude oil costs tied to prolonged Middle East instability that has disrupted Strait of Hormuz shipping routes. The beat provided modest support to Japanese equities and reinforced the BoJ's case for continued rate normalization.",
+          "sector": "Other",
           "sentiment": "positive",
-          "magnitude": "high",
-          "source": "Reuters",
-          "publishedAtISO": "2026-11-12T06:00:00Z",
-          "publishedAt": "Nov 12, 2026, 13:00 Bangkok"
+          "magnitude": "medium",
+          "source": "Ministry of Finance Japan / Investing.com",
+          "publishedAtISO": "2026-11-18T07:17:00Z",
+          "publishedAt": "Nov 18, 2026, 14:17 Bangkok"
         },
         {
-          "headline": "TSMC, SK Hynix Slide as Jensen Huang Quits Nvidia Amid Scandal",
-          "body": "Nvidia founder Jensen Huang resigned as president and CEO on November 11, 2026, with CFO Colette Kress named interim CEO and Harvey C. Jones appointed first-ever board chair. TSMC shares fell 2% and SK Hynix dropped 1.6% on the news, as investors fretted over the loss of Nvidia's most aggressive champion of Taiwan investment, though Samsung Electronics edged up 0.8%. Taiwan suppliers say near-term demand for Vera Rubin and Feynman platforms is intact, but warn that a successor may not sustain Huang's pace of ecosystem-level deals and supply-chain commitments worth ~$150bn annually in Taiwan.",
+          "headline": "Asian AI Stocks Slide Broadly; Nikkei, KOSPI, Hang Seng Fall on Wall Street Tech Rout",
+          "body": "Asian equities declined broadly on November 17-18 as AI-sector selling that originated on Wall Street extended across the region, with the KOSPI dropping 2.6% to 4,968.48 — its lowest close since February and the first close below 5,000 in nine months — while the Nikkei 225 fell 1.3% and the Hang Seng shed 1.0%-1.2%. SoftBank Group tumbled over 6% across two sessions amid continued fallout from its failed $5.4 billion ABB Robotics acquisition and broader AI infrastructure uncertainty, while Samsung Electronics fell 3.1%, SK Hynix dropped 1.8%, and Tokyo Electron slumped 7.1%. The sell-off was compounded by hawkish October FOMC minutes reinforcing December Fed hike expectations and a 10-year US Treasury yield holding above 5%. The Nikkei is down approximately 7% in November, with the region's AI hardware names bearing the brunt of the rotation.",
           "sector": "Technology",
           "sentiment": "negative",
           "magnitude": "high",
-          "source": "Reuters",
-          "publishedAtISO": "2026-11-12T03:25:00Z",
-          "publishedAt": "Nov 12, 2026, 10:25 Bangkok"
+          "source": "AP / Saxo Bank APAC Research",
+          "publishedAtISO": "2026-11-17T23:01:00Z",
+          "publishedAt": "Nov 18, 2026, 06:01 Bangkok"
         }
       ]
     },
@@ -125,57 +125,57 @@
       "id": "commodities",
       "label": "Commodities",
       "ticker": "WTI · Brent · Gas · RBOB · Heating Oil · Coal · Gold · Silver · Copper · Aluminum · Iron Ore · Lithium · Platinum · Palladium · Grains · Softs · Oilseeds · Lumber · Rubber · BDI",
-      "lastUpdated": "2026-11-13T03:54:35.587Z",
+      "lastUpdated": "2026-11-19T08:22:21.560Z",
       "news": [
         {
-          "headline": "Copper Hits Three-Month Low Near $6.20/lb as AI Demand Rethink and Rate Fears Converge",
-          "body": "Copper futures fell to $6.20/lb on November 12 — the lowest in at least three months and down 7.15% over the past month — as markets reassessed the magnitude of AI-infrastructure-driven demand following Nvidia CEO Jensen Huang's abrupt resignation. The CPER copper ETF closed at $37.24, its third consecutive daily loss and 10.1% below its September peak. Rising U.S. interest rates, a firmer dollar, and weak Chinese demand signals compounded the sell-off in base metals broadly; LME copper inventories rose by 3,050 tonnes on November 11. Copper bounced fractionally in Asian trade on November 13, suggesting oversold technicals, but macro headwinds from Fed tightening and demand uncertainty keep the outlook pressured.",
-          "sector": "Base Metals",
+          "headline": "US Wheat Futures Plunge 4.1% in Broad Grain Selloff; Dollar and Risk-Off Dominate",
+          "body": "CBOT SRW wheat fell 4.1–4.2% on Nov 18 to ~570¢/bu, with winter wheat contracts breaking through recent support and triggering additional technical selling; December corn lost 11.25¢ (-2.5%) to 435.5¢ and January soybeans shed 8.75¢. The selloff was driven by a 19-month-high US dollar reducing export competitiveness and broad risk-off sentiment across commodity markets, with Paris milling wheat gapping lower in sympathy. The initial Black Sea risk premium added from Ukraine's Kerch Bridge strike failed to hold, while Argentina's Rosario exchange raised its wheat crop estimate to 24.3 MMT, adding bearish supply-side pressure.",
+          "sector": "Agriculture",
           "sentiment": "negative",
-          "magnitude": "high",
-          "source": "Bloomberg / Rio Times / Trading Economics",
-          "publishedAtISO": "2026-11-13T01:09:00Z",
-          "publishedAt": "Nov 13, 2026, 08:09 Bangkok"
+          "magnitude": "medium",
+          "source": "Total Farm Marketing / Grain Central / Trading Economics",
+          "publishedAtISO": "2026-11-18T22:00:00Z",
+          "publishedAt": "Nov 19, 2026, 05:00 Bangkok"
         },
         {
-          "headline": "Gold Extends Decline to 13-Month Low as Fed Hike Bets and Oil Pressures Mount",
-          "body": "Spot gold slid nearly 3% intraday on November 12 to around $3,870/oz, its lowest level in approximately 13 months, dragged down by a hotter-than-expected October CPI, a firmer U.S. dollar, and 10-year Treasury yields approaching 5%. CME FedWatch now prices ~88.8% odds of a 25bp December Fed hike, with 11.2% odds for a 50bp move after Fed Governor Waller signaled readiness for more aggressive tightening. ANZ analysts flagged that rising energy costs, stronger economic data, and a dollar above 103 have collectively weakened investment demand for bullion. Gold has shed roughly 4.65% over the past month and is down over 30% from its January 2026 all-time high of $5,608.",
+          "headline": "Gold Hits 14-Month Low as Hawkish FOMC Minutes Cement Dec Rate Hike Bets",
+          "body": "Spot gold tumbled 3.2% to ~$3,740/oz on Nov 18, its lowest close since September 2025, after FOMC minutes released that day showed 'almost all' Fed officials judged further rate hikes appropriate, with the Fed holding at 3.75–4.00% on a 10-2 vote. Fed Governor Waller called for a potential 50bp hike in December; markets now price a ~92–95% probability of at least a 25bp move. The dollar surged to a 19-month high, raising the opportunity cost of holding non-yielding bullion. Gold is down ~3.7% on the week and ~33.5% from its all-time high, with next support cited near $3,500.",
           "sector": "Gold",
           "sentiment": "negative",
           "magnitude": "high",
-          "source": "Investing.com / Kitco",
-          "publishedAtISO": "2026-11-12T20:03:00Z",
-          "publishedAt": "Nov 13, 2026, 03:03 Bangkok"
+          "source": "Reuters / Bloomberg / CNBC",
+          "publishedAtISO": "2026-11-18T21:33:00Z",
+          "publishedAt": "Nov 19, 2026, 04:33 Bangkok"
         },
         {
-          "headline": "Houthis Strike Saudi East-West Pipeline and Yanbu Oil Facility; Brent Surges 3.5%",
-          "body": "Yemen's Houthi forces claimed drone and ballistic missile strikes on November 12 against Pumping Station No. 7 on Saudi Arabia's East-West crude pipeline and an oil facility in the Red Sea port of Yanbu, as well as an Aramco building in Riyadh. Brent crude surged 3.49% to settle near $96/bbl and WTI gained 2.6% to ~$88.74, reversing earlier session losses as supply-risk premium was rapidly repriced. The East-West Pipeline is now routing roughly 4 million barrels per day — about 4% of global supply — after Hormuz Strait disruptions, making it a critical chokepoint. Saudi Arabia's military coalition said it intercepted and destroyed two Houthi drones, but structural supply-disruption risk remains elevated.",
+          "headline": "Ukraine Destroys Kerch Bridge Road Span, Blocking Black Sea Grain Routes",
+          "body": "Ukraine struck the Kerch Bridge in a complex missile and drone attack during the night of Nov 17–18, dropping the road vehicle span and halting traffic, with a follow-on strike reported Nov 18. The arch fell into the Kerch Strait, blocking freighter access from southwestern Russia and occupied Ukrainian regions to the Black Sea. Kansas wheat futures initially rallied ~2.3% on the Black Sea risk premium, while Chicago SRW added ~1.4% before reversing sharply on Nov 18 amid broader commodity risk-off. Ukraine's agriculture ministry separately warned its 2027 wheat crop could fall ~33% to ~17 MMT.",
+          "sector": "Agriculture",
+          "sentiment": "negative",
+          "magnitude": "high",
+          "source": "Al Jazeera / The War Zone / Grain Central",
+          "publishedAtISO": "2026-11-18T19:49:00Z",
+          "publishedAt": "Nov 19, 2026, 02:49 Bangkok"
+        },
+        {
+          "headline": "Copper Craters to 7-Month Low as AI Demand Doubts and China Weakness Bite",
+          "body": "LME copper fell as much as 4% to ~$12,700/t on Nov 18 — its lowest intraday level since mid-April — as a strengthening dollar compounded concerns over AI-sector demand and weak Chinese economic data. Prices broke below the $6/lb threshold and the 200-day moving average, extending a streak of weekly declines described as the longest in two years; aluminium dropped 2.2% and zinc fell 1.3% concurrently. Mining.com noted the selloff has wiped ~$186bn off the market caps of top copper producers over the past month. Stan Druckenmiller was reported to have gone short copper, while Asia Copper Week delegates described demand as 'recessionary-like'.",
+          "sector": "Base Metals",
+          "sentiment": "negative",
+          "magnitude": "high",
+          "source": "Bloomberg / The Edge Singapore / Mining.com",
+          "publishedAtISO": "2026-11-18T17:46:00Z",
+          "publishedAt": "Nov 19, 2026, 00:46 Bangkok"
+        },
+        {
+          "headline": "Crude Extends Losses as API Reports 5.28M-Barrel US Stock Build; IEA Flags Q4 Surplus",
+          "body": "Brent fell ~1.3% and WTI dropped ~3.2% to its lowest level since late August 2026 on Nov 18, after API data showed a 5.28m-barrel crude stock build and 5.12m-barrel gasoline build for the week ended Nov 13 — both well above expectations. The EIA's official release that day confirmed stocks rose ~3.4m barrels, with crude, gasoline and heating oil all building above forecasts. The IEA had already flagged a Q4 supply surplus of ~1.7m bpd, while Goldman Sachs forecast Brent to average $88/bbl in 2027. Brent is now down ~20% in November and ~21% from its Oct 30 peak of $117.64, though remains up >50% year-to-date on Middle East war premium.",
           "sector": "Energy",
           "sentiment": "negative",
           "magnitude": "high",
-          "source": "Reuters / Cyprus Mail / Middle East Eye",
-          "publishedAtISO": "2026-11-12T19:06:00Z",
-          "publishedAt": "Nov 13, 2026, 02:06 Bangkok"
-        },
-        {
-          "headline": "EU TTF Natural Gas Jumps 7-8% to Two-Week High on Norwegian Outages and Low Storage",
-          "body": "European TTF natural gas prices surged 7–8% on November 12 to above €93–95/MWh, the highest in two weeks, compounding a year-on-year gain of over 206%. Unplanned outages at Norway's Troll and Åsgard fields cut Norwegian pipeline deliveries roughly 9% below year-ago levels, while EU storage fell below 72% capacity versus a five-year seasonal average of 89%, with German inventories below 60%. Trump's rejection of an Iran deal and reduced Qatari LNG flows through the Strait of Hormuz further tightened the winter supply outlook. Forecasts of a cold snap from November 17 and ENTSOG modeling showing inventories could end winter near 10% full under a cold scenario amplified the move.",
-          "sector": "Energy",
-          "sentiment": "negative",
-          "magnitude": "high",
-          "source": "InstaForex / Eurasia Business News",
-          "publishedAtISO": "2026-11-12T15:39:00Z",
-          "publishedAt": "Nov 12, 2026, 22:39 Bangkok"
-        },
-        {
-          "headline": "Silver Drops 3%+ to Near $50/oz as Dollar Surge and Fed Tightening Fears Bite",
-          "body": "Spot silver fell 3.23% to around $50/oz on November 12, its lowest close in recent months and extending a 15.5% monthly decline, the sharpest one-month drop among major precious metals. The sell-off mirrors gold's but is amplified by silver's dual role as both a monetary and industrial metal, with copper simultaneously dropping ~1.2% to a three-month low of $6.20/lb as AI-sector demand assumptions are revised lower following Nvidia CEO Jensen Huang's resignation. Fed Governor Waller's hawkish signals and an October CPI print of +0.4% MoM drove December hike odds to ~88.8%, raising the opportunity cost of non-yielding metals. Traders now await Friday's October PPI data, with headline PPI expected at 6.6% YoY, as the next key inflation test for precious metals.",
-          "sector": "Precious Metals",
-          "sentiment": "negative",
-          "magnitude": "high",
-          "source": "FXStreet / Trading Economics",
-          "publishedAtISO": "2026-11-12T15:00:00Z",
-          "publishedAt": "Nov 12, 2026, 22:00 Bangkok"
+          "source": "Reuters / Invezz / TradingView",
+          "publishedAtISO": "2026-11-18T15:30:00Z",
+          "publishedAt": "Nov 18, 2026, 22:30 Bangkok"
         }
       ]
     }

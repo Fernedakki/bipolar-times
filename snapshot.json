@@ -2,64 +2,64 @@
   "publication": "The BiPolar Times",
   "slogan": "The Newspaper That Connects The Markets Of Both Worlds",
   "timezone": "Asia/Bangkok",
-  "exportedAt": "2026-12-04T01:36:04.166Z",
+  "exportedAt": "2026-12-11T15:28:52.334Z",
   "generatedFrom": "private-dashboard",
   "sections": {
     "us": {
       "id": "us",
       "label": "US",
       "ticker": "NYSE · NASDAQ · S&P 500",
-      "lastUpdated": "2026-12-04T01:34:58.588Z",
+      "lastUpdated": "2026-12-11T15:26:10.081Z",
       "news": [
         {
-          "headline": "November NFP Due Fri; Markets Price ~90K Jobs Ahead of Dec 9 Fed Hike Decision",
-          "body": "The November nonfarm payrolls report is due Friday, December 4 at 8:30 a.m. ET, with consensus forecasts centered around 90,000 new jobs versus 165,000 in October, and unemployment seen steady at 4.1%. The report is the final major labor data point before the Federal Reserve's December 9 policy meeting, where markets price a quarter-point hike at ~94% probability. ADP counted only 76,000 private-sector jobs added in November, reinforcing expectations for a material slowdown. With a hike nearly fully priced, UBS warns the market reaction could be asymmetric — a hot print adding limited upside for yields while a weak print could raise concerns about the broader economic trajectory heading into 2027.",
-          "sector": "Other",
-          "sentiment": "neutral",
-          "magnitude": "high",
-          "source": "Reuters / Unusual Whales / moomoo",
-          "publishedAtISO": "2026-12-04T13:30:00Z",
-          "publishedAt": "Dec 4, 2026, 20:30 Bangkok"
-        },
-        {
-          "headline": "Salesforce Plunges ~13% on Soft Q4 Guidance; Snowflake Surges ~10% on AI Revenue Beat",
-          "body": "Salesforce (CRM) reported Q3 FY2027 revenue of $11.63B (+13% YoY) and adjusted EPS of $4.14, both beating estimates, but shares fell up to 13% after Q4 revenue guidance of $12.14–$12.29B missed the $12.34B consensus. Snowflake (SNOW) posted Q3 product revenue growth of 45% — a fourth consecutive quarter of acceleration — sending shares up ~10% in after-hours before giving back some gains in Thursday's regular session. The divergence underscores growing investor intolerance for AI spending without clear returns: Snowflake's accelerating growth was rewarded, while Salesforce's decelerating forward outlook was penalized. CRM closed Thursday near $182, while SNOW ended lower on the day due to a CFO replacement and EPS miss despite the revenue surge.",
+          "headline": "Nvidia leads Wall Street rout, losing $175 billion in value as CEO testifies",
+          "body": "Nvidia closed Thursday at its lowest since Nov. 20, down about 5.5%, and shed roughly $175 billion in market value. Yahoo Finance reported CEO Jensen Huang testifying behind closed doors, and Chip Dispatch cited a 10-Q disclosing SEC, DOJ and Commerce probes. Apple, Alphabet and Microsoft each lost over $100 billion, and the Philadelphia Semiconductor Index fell 4.69%. Nvidia edged up 0.3% in early Friday trading.",
           "sector": "Technology",
           "sentiment": "negative",
           "magnitude": "high",
-          "source": "Reuters / CNBC / Hokanews",
-          "publishedAtISO": "2026-12-03T21:00:00Z",
-          "publishedAt": "Dec 4, 2026, 04:00 Bangkok"
+          "source": "Yahoo Finance",
+          "publishedAtISO": "2026-12-11T10:06:00Z",
+          "publishedAt": "Dec 11, 2026, 17:06 Bangkok"
         },
         {
-          "headline": "Quantum & Cybersecurity Stocks Surge 13–20% on NSA Post-Quantum Encryption Advisory",
-          "body": "IonQ (IONQ) surged ~20%, Rigetti (RGTI) gained ~16%, and D-Wave (QBTS) jumped ~13% on December 3 after the NSA, CISA, and the Office of the National Cyber Director jointly urged organizations to accelerate migration to post-quantum cryptography, citing AI-enabled threats to current encryption standards. Major tech firms including Microsoft, Cloudflare, and Anthropic amplified the advisory, with Cloudflare's CEO warning investors to \"do not ignore this.\" Cybersecurity names also rallied sharply, with Palo Alto Networks +14%, CrowdStrike +13.5%, and Zscaler +14% on the session, while Bitcoin slumped ~10% on fears that quantum computing could compromise crypto wallets. The NSA noted the threat is not immediate, raising questions about the durability of the move.",
-          "sector": "Technology",
-          "sentiment": "positive",
-          "magnitude": "high",
-          "source": "FinanceFeeds / Motley Fool / CNBC",
-          "publishedAtISO": "2026-12-03T17:14:00Z",
-          "publishedAt": "Dec 4, 2026, 00:14 Bangkok"
-        },
-        {
-          "headline": "Nvidia CEO Huang Admits Chip Smuggling to China in Contentious Senate Testimony",
-          "body": "Nvidia CEO Jensen Huang testified before the Senate Banking Committee on December 3, publicly acknowledging for the first time that computers containing Nvidia's advanced AI chips are being smuggled to China — reversing his long-held public position. Huang maintained Nvidia did not knowingly sell to customers diverting chips, and denied sharing sensitive information with his affair partner Alice Huang, an executive at Megaspeed whom U.S. officials allege had contact with Chinese intelligence. Senators from both parties accused Huang of \"willful blindness\" and Elizabeth Warren charged he had \"repeatedly lied\" to investors. Nvidia shares slipped on the day despite the broader Nasdaq gaining, with the stock still roughly 40% off its 52-week highs amid intensifying congressional and regulatory scrutiny over export controls.",
-          "sector": "Technology",
+          "headline": "Bank stocks sink 3% as KBW index nears bear market, 20% off record high",
+          "body": "The S&P bank index fell about 3% on Thursday, leaving it roughly 20% below its most recent record high. The Invesco KBW Bank ETF was heading toward a bear-market close. Banks fell as the Fed's 25-basis-point hike on Dec. 9, with two more hikes projected for 2027, collided with November CPI still at 3.7% annually. Investors are weighing financing-cost pressure and AI-funding worries, and year-end tax-loss selling added to the pressure.",
+          "sector": "Finance",
           "sentiment": "negative",
           "magnitude": "high",
-          "source": "NPR / Washington Post / Al Jazeera",
-          "publishedAtISO": "2026-12-03T14:28:00Z",
-          "publishedAt": "Dec 3, 2026, 21:28 Bangkok"
+          "source": "Reuters / The Motley Fool",
+          "publishedAtISO": "2026-12-10T22:17:00Z",
+          "publishedAt": "Dec 11, 2026, 05:17 Bangkok"
         },
         {
-          "headline": "Kroger Q3 Adj. EPS Beats at $1.23 but Comp Sales Up Just 0.1%; FY Guidance Raised",
-          "body": "Kroger (KR) reported Q3 2026 adjusted EPS of $1.23, beating the $1.17 consensus by 5%, with revenue of $34.87B topping the $34.59B estimate. However, identical sales excluding fuel grew only 0.1%, pointing to persistent consumer spending pressure in the grocery sector, and the full-year comparable-sales outlook drifted toward the lower end of its existing 0.2–0.8% range. The grocer raised its full-year adjusted EPS guidance to $5.20–$5.35 from $5.10–$5.30 and authorized a new share buyback. The result highlighted a split between margin management and topline softness — a concern for the broader consumer staples sector heading into the holiday quarter with elevated interest rates weighing on discretionary spending.",
-          "sector": "Other",
-          "sentiment": "neutral",
+          "headline": "Caterpillar tumbles 7.8% as data-center pause jolts AI-buildout industrials",
+          "body": "Caterpillar closed down 7.77% at $530.20, a heavy drag on the Dow. The sell-off followed Nscale's decision to pause construction at its West Virginia data center while it seeks financing. Caterpillar is a key supplier of power-generation and heavy equipment to data-center builders. The move showed that AI-financing stress is now hitting industrial stocks that had gained from the buildout.",
+          "sector": "Industrial",
+          "sentiment": "negative",
+          "magnitude": "high",
+          "source": "Reuters",
+          "publishedAtISO": "2026-12-10T21:45:00Z",
+          "publishedAt": "Dec 11, 2026, 04:45 Bangkok"
+        },
+        {
+          "headline": "Dow plunges 1,587 points, S&P 500 sheds 2.9% as AI stocks and CPI hit Wall Street",
+          "body": "The Dow fell 3.1% to 49,149, the S&P 500 fell 2.9% to 7,047 and the Nasdaq fell 3% to 23,334 on Dec. 10. These were the worst sessions since Nov. 20 for the S&P and Nasdaq, and the Dow's biggest drop since Nov 5. Sticky November inflation, rate-hike fears and AI-financing concerns drove the selling. Breadth was heavily negative: 29 of 30 Dow components fell, and NYSE decliners outnumbered advancers 2,432 to 413.",
+          "sector": "Finance",
+          "sentiment": "negative",
+          "magnitude": "high",
+          "source": "Investing.com",
+          "publishedAtISO": "2026-12-10T21:30:00Z",
+          "publishedAt": "Dec 11, 2026, 04:30 Bangkok"
+        },
+        {
+          "headline": "Birkenstock plunges 23% on weak fiscal guidance, among S&P-area biggest decliners",
+          "body": "Birkenstock Holding, which trades on the NYSE, fell 23.05% on Thursday after it issued weak fiscal guidance. It was one of the day's biggest individual losers in a broad sell-off in which about 95% of S&P 500 stocks fell. The drop raises concern about consumer discretionary and premium-footwear demand as inflation stays near 3.7% and the Fed keeps tightening.",
+          "sector": "Consumer",
+          "sentiment": "negative",
           "magnitude": "medium",
-          "source": "SEC / STL.News / The Lincolnian Online",
-          "publishedAtISO": "2026-12-03T13:00:00Z",
-          "publishedAt": "Dec 3, 2026, 20:00 Bangkok"
+          "source": "The Motley Fool",
+          "publishedAtISO": "2026-12-10T21:16:00Z",
+          "publishedAt": "Dec 11, 2026, 04:16 Bangkok"
         }
       ]
     },
@@ -67,57 +67,57 @@
       "id": "asia",
       "label": "East + SE Asia",
       "ticker": "Nikkei · HSI · SSE · KOSPI · TWSE · SET · SGX · IDX · KLSE · PSEi · VN-Index",
-      "lastUpdated": "2026-12-04T01:33:19.940Z",
+      "lastUpdated": "2026-12-11T15:26:46.012Z",
       "news": [
         {
-          "headline": "Samsung & SK Hynix Extend 7-Session Win Streak; Goldman Upgrades Micron to Buy",
-          "body": "Samsung Electronics and SK Hynix rose for a seventh consecutive session on December 4, with Samsung up over 2% and SK Hynix surging more than 4% in Seoul early trade, lifting the KOSPI above the 5,600 mark. The rally was driven by an overnight 3.9% surge in the Philadelphia Semiconductor Index, boosted by Goldman Sachs upgrading Micron to Buy and SanDisk jumping 12%. KB Securities noted US cloud companies hold only about 10 days of AI memory inventory, flagging acute supply tightness, and named Samsung and SK Hynix as top sector picks with the upcycle seen extending through 2028. The six-session cumulative KOSPI gain stands at 17.47%, making it one of the sharpest short-term rebounds in Korean market history and a key barometer for global AI hardware sentiment.",
+          "headline": "Hang Seng closes down 0.88% as AI hardware and gold miners slide",
+          "body": "The Hang Seng Index fell 0.88% to 22,227.41 on Dec 11, on AI financing worries and expectations of a hawkish Fed. Turnover was HK$214.3bn. Roboteco dropped 10.51%, Hua Hong Semiconductor fell 4.93% and Shandong Gold fell 3.81%. The Hang Seng Tech Index rose 0.31% as auto and consumer names gained on partnerships and policy support.",
           "sector": "Technology",
-          "sentiment": "positive",
-          "magnitude": "high",
-          "source": "Seoul Economic Daily / Bloomingbit / Invezz",
-          "publishedAtISO": "2026-12-04T08:20:00Z",
-          "publishedAt": "Dec 4, 2026, 15:20 Bangkok"
+          "sentiment": "negative",
+          "magnitude": "medium",
+          "source": "Longbridge",
+          "publishedAtISO": "2026-12-11T08:30:00Z",
+          "publishedAt": "Dec 11, 2026, 15:30 Bangkok"
         },
         {
-          "headline": "Japan, US Vow Coordinated FX Vigilance as Yen Slides Past ¥161; Intervention Risk Rises",
-          "body": "Japanese Finance Minister Satsuki Katayama and US Treasury Secretary Scott Bessent held a 25-minute online meeting on December 4 after the yen weakened to a four-month low past ¥161 per dollar, referencing a coordinated intervention framework established earlier in the year. Katayama told reporters the two sides agreed to \"maintain a high sense of urgency\" and to uphold positions from their prior joint intervention, while Bessent confirmed the call covered the yen outlook and broader currency market developments. The yen's weakness is a double-edged sword for Japanese equities — it boosts exporters but raises import-cost inflation risks — and the intervention threat capped USD/JPY gains, lifting the yen modestly during Asian trade. Nikkei futures held above 62,000 as markets weighed whether a second round of coordinated yen-buying could be imminent ahead of the US non-farm payrolls report.",
+          "headline": "Kospi plunges 5.4%, Taiex falls 5.3% as AI financing fears hit Asia",
+          "body": "On Dec 11 the Kospi closed down 5.36% at 5,064.32 after a sidecar trading halt. The Taiex fell 5.31% to 36,814.39, its sixth-largest point drop on record. The Nikkei lost 3.76% to 57,564.61 and MSCI Asia ex-Japan fell about 3.3% intraday. The sell-off followed a roughly 3% US drop after in-line 3.7% November CPI reinforced expectations of further Fed hikes.",
           "sector": "Finance",
-          "sentiment": "neutral",
+          "sentiment": "negative",
           "magnitude": "high",
-          "source": "Japan Times / Nikkei Asia / FXStreet",
-          "publishedAtISO": "2026-12-04T03:09:00Z",
-          "publishedAt": "Dec 4, 2026, 10:09 Bangkok"
+          "source": "AP / Kucoin",
+          "publishedAtISO": "2026-12-11T07:30:00Z",
+          "publishedAt": "Dec 11, 2026, 14:30 Bangkok"
         },
         {
-          "headline": "SoftBank Surges ~9% on AI Rally; Short Reports Allege Arm Financial Irregularities",
-          "body": "SoftBank Group surged 8.74–9.79% on Dec. 3, contributing 221+ index points to the Nikkei's 1.6% advance, as AI-related buying swept Japanese tech stocks. Simultaneously, Hunterbrook Media and The Bear Cave published reports alleging SoftBank inflates Arm's revenue via $700M in related-party sales and conceals a loan-to-value ratio of up to 29.5% — far above its stated 15.9% — while pledging five of every six Arm shares to fund over $80B in AI bets. SoftBank denied the allegations, stating all Arm transactions are conducted on market terms. The dual dynamic — AI tailwind versus balance-sheet scrutiny — leaves the stock exposed to sharp reversals.",
-          "sector": "Technology",
-          "sentiment": "neutral",
-          "magnitude": "high",
-          "source": "Reuters / Investing.com / GazeWire",
-          "publishedAtISO": "2026-12-03T20:34:00Z",
-          "publishedAt": "Dec 4, 2026, 03:34 Bangkok"
-        },
-        {
-          "headline": "Nikkei +1.6%, KOSPI +3.2% as Asia Chip Stocks Rally Despite Nvidia Senate Probe",
-          "body": "Asian semiconductor and AI-linked equities surged on Dec. 3 even as Nvidia fell 3% ahead of CEO Jensen Huang's Senate Banking Committee testimony on alleged chip-export violations to China. Tokyo Electron jumped 6.4% and Advantest rose 7.68%, while SK Hynix climbed 4.34% and Samsung gained ~3%; the Nikkei closed at 61,571 and the KOSPI at 5,516. Investors appeared to price in a scenario where tighter US export controls on Nvidia could benefit Asian chip-equipment and memory makers by redirecting demand. The DOJ simultaneously subpoenaed Nvidia as a witness in a chip-smuggling investigation, adding regulatory overhang for the sector.",
-          "sector": "Technology",
-          "sentiment": "positive",
-          "magnitude": "high",
-          "source": "AP / CNBC / Euronews",
-          "publishedAtISO": "2026-12-03T14:00:00Z",
-          "publishedAt": "Dec 3, 2026, 21:00 Bangkok"
-        },
-        {
-          "headline": "Taiwan TAIEX Reverses 1,771-Point Intraday Swing; MediaTek Drops 5.65%",
-          "body": "Taiwan's TAIEX surged 1,115 points in early trading on Dec. 2 before reversing to close down 288 points (–0.69%) at 41,252, an intraday swing of 1,771 points. MediaTek led the selloff, falling NT$235 or 5.65% to NT$3,925, while TSMC gained 1.32% and partially cushioned the blow. Foreign investors held a record net short of 110,584 TAIEX futures contracts, underscoring persistent institutional bearishness. Analyst commentary pointed to concerns over US interest rates and AI-trade volatility as the catalyst for the sharp intraday reversal.",
+          "headline": "SK Hynix sinks 8%, Samsung 5.9%, TSMC 4.7% as Nscale pauses data centre",
+          "body": "On Dec 11 SK Hynix fell 8.12%, Samsung Electronics fell 5.89% and TSMC fell 4.74% to NT$2,010. Heavy semiconductor selling followed Nscale's pause of a US data-centre project linked to Anthropic, which raised doubts about AI infrastructure funding. In Tokyo, SoftBank Group fell about 4%. Mizuho said the key question has moved from whether AI demand exists to whether developers can fund capacity.",
           "sector": "Technology",
           "sentiment": "negative",
           "magnitude": "high",
-          "source": "Taiwan News / BigGo Finance / FxBrokerTrust",
-          "publishedAtISO": "2026-12-02T14:07:00Z",
-          "publishedAt": "Dec 2, 2026, 21:07 Bangkok"
+          "source": "Everhint / Kucoin",
+          "publishedAtISO": "2026-12-11T07:00:00Z",
+          "publishedAt": "Dec 11, 2026, 14:00 Bangkok"
+        },
+        {
+          "headline": "BOJ seen raising rates to 1.5% on Dec 17-18; yen near 161.6 per dollar",
+          "body": "Kyodo reports the Bank of Japan is expected to lift its policy rate to 1.5% from 1.25% at its Dec 17-18 meeting. USD/JPY traded near 161.6 on Dec 11, close to a 161.70 strike with option expiries on Dec 14. Banks and exporters are sensitive to the policy path and yen weakness. Mitsubishi UFJ fell 3.93% in the Dec 11 sell-off.",
+          "sector": "Finance",
+          "sentiment": "neutral",
+          "magnitude": "medium",
+          "source": "Kyodo / Asia Wire",
+          "publishedAtISO": "2026-12-10T22:00:00Z",
+          "publishedAt": "Dec 11, 2026, 05:00 Bangkok"
+        },
+        {
+          "headline": "Nikkei tests 60,000 as Kospi gains 1.7% on chip rebound after Fed hike",
+          "body": "On Dec 10 the Nikkei rose 0.77% to 59,814.04 after trading above 60,000 intraday, and the Kospi closed up 1.71%. The Shanghai Composite gained 0.49% to 3,652.71. The Hang Seng was little changed at 22,424.43, with AIA the biggest drag at -3.6%. Asian chip stocks recovered after the Fed hiked 25bp and signalled more to come. SoftBank jumped 4.8% and MediaTek rose 5.27%.",
+          "sector": "Technology",
+          "sentiment": "positive",
+          "magnitude": "medium",
+          "source": "AFP / Taipei Times",
+          "publishedAtISO": "2026-12-10T08:00:00Z",
+          "publishedAt": "Dec 10, 2026, 15:00 Bangkok"
         }
       ]
     },
@@ -125,57 +125,57 @@
       "id": "commodities",
       "label": "Commodities",
       "ticker": "WTI · Brent · Gas · RBOB · Heating Oil · Coal · Gold · Silver · Copper · Aluminum · Iron Ore · Lithium · Platinum · Palladium · Grains · Softs · Oilseeds · Lumber · Rubber · BDI",
-      "lastUpdated": "2026-12-04T01:35:57.861Z",
+      "lastUpdated": "2026-12-11T15:27:41.387Z",
       "news": [
         {
-          "headline": "Gold Surges ~3% to Two-Week High on Soft US ADP Data; NFP in Focus",
-          "body": "Spot gold jumped over 2% on December 3, closing at $3,733.27 — its highest level since November 18 — after a weaker-than-expected ADP private employment report raised hopes for a less hawkish Fed path in 2027. Intraday highs touched $3,778/oz before safe-haven flows were partially capped by a stronger dollar and near-fully-priced December 9 Fed rate hike (91.5% probability per CME FedWatch). Silver outperformed sharply, settling up 3.71% at $46.38/oz on COMEX, amplifying the precious metals rally. Friday's November NFP report (consensus: ~90,000 jobs) is now the critical near-term catalyst, with a soft print seen as capable of pushing gold toward $3,800+.",
-          "sector": "Gold",
-          "sentiment": "positive",
-          "magnitude": "high",
-          "source": "Reuters / Kitco / FxBrokerTrust",
-          "publishedAtISO": "2026-12-04T07:51:00Z",
-          "publishedAt": "Dec 4, 2026, 14:51 Bangkok"
-        },
-        {
-          "headline": "EU TTF Gas Drops ~4.5% as LNG Supply Improves; Storage at 10-Yr Seasonal Low",
-          "body": "Dutch TTF front-month natural gas fell 4.46% to €83/MWh on December 3, fully reversing the prior session's geopolitical spike triggered by an LNG tanker strike in the Strait of Hormuz. The pullback was driven by improving US LNG deliveries to Europe, recovering Norwegian pipeline flows, and reduced Chinese LNG import appetite freeing up cargoes for European buyers. Despite the price correction, EU gas storage stands at just 64% capacity — 10.5 percentage points below the pre-winter peak and the fastest early-season drawdown since 2016, well below the five-year seasonal average of 83%. Germany's storage has fallen to only 51%, leaving the region acutely vulnerable to cold-weather demand spikes or renewed supply shocks.",
+          "headline": "Crude Falls Over 5% to Four-Month Low on Iran De-escalation Hopes, Surplus Outlook",
+          "body": "WTI fell as much as 5.6% intraday to about $77.29 on Friday, the lowest since August. Brent dropped to about $86.8. Political developments in the US and Israel raised hopes of de-escalation in the Iran conflict, easing the supply risk premium that has held crude up since March. Expectations of a global oil surplus in 2027 and a broader commodities and equities selloff added to the pressure. Oil is heading for a sharp weekly loss, and airline shares rallied as crude fell.",
           "sector": "Energy",
-          "sentiment": "neutral",
+          "sentiment": "negative",
           "magnitude": "high",
-          "source": "Investing.com / Hellenic Shipping News / TradingPedia",
-          "publishedAtISO": "2026-12-03T15:30:00Z",
-          "publishedAt": "Dec 3, 2026, 22:30 Bangkok"
+          "source": "FinanceFeeds / Investing.com / OilPrice.com",
+          "publishedAtISO": "2026-12-11T13:00:00Z",
+          "publishedAt": "Dec 11, 2026, 20:00 Bangkok"
         },
         {
-          "headline": "Copper Extends 7-Day Rebound to 11-Month High on China Supply Squeeze",
-          "body": "LME three-month copper rose 0.4%–1.23% on December 3 to $12,404–$12,510/t, extending a ~7% rebound from last week's 11-month low after a sharp AI-driven equity selloff. The Yangshan copper import premium surged to $405/t — from just $73 three months ago — signaling acute tightness of physical supply in China driven by smelter curtailments and large US pre-tariff import stockpiling that has depleted ex-US inventories. SHFE copper jumped 1.72% to 94,610 yuan/t. COMEX settled 0.44% higher, with the CPER copper fund gaining 0.33%; however, the fund remains 18.5% below its September 2026 peak, indicating a rebound within a broader downtrend pending the Fed's December 9 decision.",
-          "sector": "Base Metals",
-          "sentiment": "positive",
+          "headline": "Gold Slips From Three-Week High to ~$3,664 as Silver Holds Near $43 After Fed Hike",
+          "body": "Spot gold was about $3,664/oz late Thursday, down roughly 0.5%, after hitting a three-week high on Wednesday. Silver was near $42.91/oz and the gold/silver ratio was about 85. The Fed's 25bp rate hike on Dec 9 strengthened the dollar and weighed on non-yielding assets. Gold is still about 13% lower year on year and well below its January record of about $5,400.",
+          "sector": "Precious Metals",
+          "sentiment": "negative",
           "magnitude": "medium",
-          "source": "Business Recorder / SP Angel / Rio Times Online",
-          "publishedAtISO": "2026-12-03T12:12:00Z",
-          "publishedAt": "Dec 3, 2026, 19:12 Bangkok"
+          "source": "Alex Lexington / Exchange-Rates.org / JM Bullion",
+          "publishedAtISO": "2026-12-11T01:11:00Z",
+          "publishedAt": "Dec 11, 2026, 08:11 Bangkok"
         },
         {
-          "headline": "Brent Crude Holds Near $95 as 18+ Tanker Attacks in Hormuz Slash Gulf Exports",
-          "body": "Brent crude traded around $94–$95/bbl on December 3, supported by at least 18 tanker attacks in the Strait of Hormuz in November alone, with Kpler data estimating Middle East crude exports fell to 15.94 million b/d last month, down sharply from 19.05 million b/d in October. Despite ongoing Hormuz incidents, Brent edged marginally lower intraday as EIA data showed US commercial crude stocks rose 3.3 million barrels to 422.2 million, adding downside pressure. Oil has risen nearly 5% from November 27 settlements, with higher insurance costs and rerouting expenses building a sturdier price floor even as Hormuz transit volumes recover toward 80% of pre-war levels. ING and EIA both forecast a 2027 supply surplus, capping medium-term upside.",
+          "headline": "Henry Hub Gas Surges Nearly 9% to Multi-Week High on Cold Forecasts, Short Covering",
+          "body": "January NYMEX natural gas rallied almost 9% on Thursday to about $3.90–$3.97/MMBtu, the highest since mid-October. This came despite a 23 Bcf EIA storage draw that was smaller than the 28 Bcf expected. Colder forecasts, record LNG feedgas demand and hedge-fund short covering drove the move. Storage is 169 Bcf above the five-year average, so the rally depends on the cold weather holding.",
           "sector": "Energy",
           "sentiment": "positive",
           "magnitude": "high",
-          "source": "Reuters / FinScans / Discovery Alert",
-          "publishedAtISO": "2026-12-03T12:00:00Z",
-          "publishedAt": "Dec 3, 2026, 19:00 Bangkok"
+          "source": "CME Group / World Today News",
+          "publishedAtISO": "2026-12-10T21:33:00Z",
+          "publishedAt": "Dec 11, 2026, 04:33 Bangkok"
         },
         {
-          "headline": "USDA Wheat Crop Rated 57% G/E; Argentine Harvest Beats Estimates, Capping Prices",
-          "body": "USDA's final 2026 crop progress report rated US winter wheat 57% good-to-excellent for a fourth consecutive weekly gain, while early Argentine harvest yields are beating expectations and SovEcon may lift its 23.4 Mt wheat estimate. Speculative short-covering drove modest CBOT wheat gains on December 3 — CBOT March wheat settled at 589.50¢/bu, still near multi-week lows — before intraday buying faded. Corn outperformed, with March corn settling at 465.00¢/bu on the same fund inflows. Supply risk from the escalating Black Sea conflict and SovEcon's cut to Russian export forecasts provides a bullish offset, but abundant Southern Hemisphere production keeps any sustained rally in check ahead of the December WASDE.",
+          "headline": "Corn Hits 5.5-Month Low After USDA Lifts Ending Stocks to 1.86B Bushels",
+          "body": "March corn fell about 2.1% (9–10 cents) to roughly $4.46/bu, a 5.5-month low, after the December WASDE. USDA cut corn exports by 100M bushels and raised 2026/27 ending stocks to 1.86B bushels, above the 1.78B trade estimate. Soybean ending stocks were left at 300M bushels and soybeans edged higher on Chinese buying. Wheat carryout rose slightly to 748M bushels, in line with expectations.",
           "sector": "Agriculture",
-          "sentiment": "neutral",
+          "sentiment": "negative",
           "magnitude": "medium",
-          "source": "Grain Central / Edge Consultancy",
-          "publishedAtISO": "2026-12-03T05:00:00Z",
-          "publishedAt": "Dec 3, 2026, 12:00 Bangkok"
+          "source": "Pro Farmer / Producer.com / Longbridge",
+          "publishedAtISO": "2026-12-10T19:00:00Z",
+          "publishedAt": "Dec 11, 2026, 02:00 Bangkok"
+        },
+        {
+          "headline": "Copper and Aluminum Slip as Fed Hike Lifts Dollar; Chinese Smelter Shares Tumble",
+          "body": "COMEX copper eased to about $5.49/lb on Dec 10 from $5.58 the previous day, and aluminum slipped to about $1.25/lb. Jiangxi Copper fell almost 6% in Hong Kong. Iron ore was steady near $91.5/t, with Dalian iron ore down about 0.5%. A stronger dollar after the Fed's rate hike weighed on industrial metals. Iron ore is down about 14% year on year.",
+          "sector": "Base Metals",
+          "sentiment": "negative",
+          "magnitude": "medium",
+          "source": "DailyMetalPrice / Trading Economics / Redimin",
+          "publishedAtISO": "2026-12-10T12:00:00Z",
+          "publishedAt": "Dec 10, 2026, 19:00 Bangkok"
         }
       ]
     }
